@@ -1,0 +1,6 @@
+{
+  "name": "공강 한끼 (Campus Table)",
+  "description": "인하공전·용현동 자취촌 대학생을 위한 공강 시간 밥약 및 배달 1/N 매칭 서비스",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
